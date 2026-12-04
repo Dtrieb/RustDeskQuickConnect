@@ -6,7 +6,7 @@
   "Author": "Daniel + Gemini",
   "Version": "1.0.0",
   "Language": "python",
-  "Website": "https://www.flowlauncher.com/docs/#/plugin-dev",
+  "Website": "https://github.com/Dtrieb/RustDeskQuickConnect",
   "IcoPath": "C:\\Program Files\\RustDesk\\rustdesk.exe",
   "ExecuteFileName": "main.py"
 }
