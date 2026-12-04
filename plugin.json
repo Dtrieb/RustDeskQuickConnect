@@ -1,0 +1,12 @@
+{
+  "ID": "8f2b1c7a-4e9d-4a3b-9c1d-5e7f8a9b0c1d",
+  "ActionKeyword": "rd",
+  "Name": "RustDesk Quick Connect",
+  "Description": "Liest gespeicherte Namen und IDs aus lokalen RustDesk-Dateien und startet die Verbindung.",
+  "Author": "Daniel + Gemini",
+  "Version": "1.0.0",
+  "Language": "python",
+  "Website": "https://www.flowlauncher.com/docs/#/plugin-dev",
+  "IcoPath": "C:\\Program Files\\RustDesk\\rustdesk.exe",
+  "ExecuteFileName": "main.py"
+}
