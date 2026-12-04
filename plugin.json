@@ -3,7 +3,7 @@
   "ActionKeyword": "rd",
   "Name": "RustDesk Quick Connect",
   "Description": "Liest gespeicherte Namen und IDs aus lokalen RustDesk-Dateien und startet die Verbindung.",
-  "Author": "Daniel + Gemini",
+  "Author": "Dtrieb + Gemini",
   "Version": "1.0.0",
   "Language": "python",
   "Website": "https://github.com/Dtrieb/RustDeskQuickConnect",
